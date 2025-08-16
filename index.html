@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Rotas 🗺️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simulador de Rotas</h1>
+
+    <div class="input-group">
+      <input type="text" id="start" placeholder="Ponto de partida (ex: Rio de Janeiro)">
+      <input type="text" id="end" placeholder="Destino (ex: São Paulo)">
+      <button id="routeBtn">Calcular Rota</button>
+    </div>
+
+    <div id="map"></div>
+    <div id="info"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
